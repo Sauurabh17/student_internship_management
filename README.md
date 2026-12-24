@@ -10,9 +10,7 @@ Features
 - Persistent JSON storage
 - Input validation and exception handling
 - Object-oriented design using classes, inheritance, encapsulation, and abstraction
-Requirements
-- Python 3.10 or newer (the project uses match-case)
-- No third-party packages are required
+
 Run the project
 1. Download student_internship_management.py.
 2. Open a terminal in the downloaded folder.
