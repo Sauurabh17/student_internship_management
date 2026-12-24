@@ -1,4 +1,5 @@
 Student & Internship Management System Using Python
+
 Overview
 A menu-driven Python application for managing student details, internship registrations, attendance, and academic performance.
 Features
@@ -19,6 +20,7 @@ Run the project
 4. Select an option from the menu.
 5. Records are saved in sms_data.json in the same folder.
 Jupyter Notebook
+
 Open Python_Practical_Assignment.ipynb in Jupyter Notebook and run the practical cells in order. The final project code is included in the notebook.
 Data storage
 The application creates sms_data.json automatically when records are saved. Keep this file to retain your data.
