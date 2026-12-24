@@ -19,6 +19,6 @@ Run the project
 5. Records are saved in sms_data.json in the same folder.
 Jupyter Notebook
 
-Open Dec23assignment.ipynb in Jupyter Notebook and run the practical cells in order. The final project code is included in the notebook.
+Open student_internship_management.ipynb in Jupyter Notebook and run the practical cells in order. The final project code is included in the notebook.
 Data storage
 The application creates sms_data.json automatically when records are saved. Keep this file to retain your data.
